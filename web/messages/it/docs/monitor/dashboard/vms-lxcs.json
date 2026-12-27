@@ -48,7 +48,7 @@
     ],
     "clickHint": "Un clic su una riga apre i dettagli, sia per guest attivi sia per guest arrestati.",
     "columnsTitle": "Colonne e colonna Immagine / SO",
-    "columnsBody": "Usa <strong>Impostazioni colonne</strong> per mostrare o nascondere colonne, trascinarle per cambiarne l’ordine, ridimensionarle o ordinarle. <strong>Immagine / SO</strong> è facoltativa e nascosta per impostazione predefinita: attivala in <strong>Colonne visibili</strong> e compare accanto a <strong>Tipo · ID</strong>. Mostra l’immagine di origine di un guest OCI o la distribuzione eseguita da una VM o un LXC.",
+    "columnsBody": "Usa <strong>Impostazioni colonne</strong> per mostrare o nascondere colonne, trascinarle per cambiarne l’ordine, ridimensionarle o ordinarle. <strong>Immagine / SO</strong> è facoltativa e nascosta per impostazione predefinita: attivala in <strong>Colonne visibili</strong> e compare accanto a <strong>Tipo · ID</strong>. Mostra l’immagine di origine di un guest OCI o la distribuzione eseguita da una VM o un LXC. Trascina il separatore di una colonna per ridimensionarla, anche su dispositivi touch come l’iPad.",
     "columnsItems": [
       "<strong>Guest OCI</strong> — riferimento dell’immagine abbreviato senza registro, namespace o digest, mantenendo il tag esatto (ad esempio <code>cloudflared-web:latest</code> o <code>qbittorrent:5.3.1_v2.1.3-ls491</code>). Passa il mouse per vedere il riferimento completo, digest incluso.",
       "<strong>Guest LXC</strong> — etichetta leggibile della distribuzione da <code>/etc/os-release</code> (ad esempio <code>Debian 13.7</code>, <code>Ubuntu 24.04</code> o <code>Alpine 3.20.2</code>), aggiornata a ogni controllo degli aggiornamenti; un guest arrestato mantiene l’ultimo valore noto.",
